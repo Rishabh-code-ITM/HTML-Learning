@@ -1,0 +1,56 @@
+<!-- Create a Student Registration Form using HTML with the following fields:
+1. Name
+2. Email
+3. Password
+4. Gender (Male and Female)
+5. Hobbies (Coding and Reading)
+6. Submit Button -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form action="#" method="post">
+        <p>
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required>
+        </p>
+
+        <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+            <label for="Password">Password:</label><br>
+            <input type="password" id="Password" name="Password" required>
+        </p>
+
+        <p>
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+        </p>
+
+        <p>
+            <label>Hobbies:</label><br>
+            <input type="checkbox" id="coding" name="hobbies" value="Coding">
+            <label for="coding">Coding</label>
+            <input type="checkbox" id="reading" name="hobbies" value="Reading">
+            <label for="reading">Reading</label>
+        </p>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+
+</html>
